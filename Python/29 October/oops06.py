@@ -8,4 +8,4 @@ print(factorial(5))  # Output: 120
 
 def squares(n):
     n*n
-    
+data
