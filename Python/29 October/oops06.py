@@ -9,4 +9,4 @@ print(factorial(5))  # Output: 120
 def squares(n):
     return n*n
 data=[1,2,3,4,5,6,7,8,9,10,2,13,14,15,16,17,18,19]
-print(dict(map(squares,data)))
+print((map(squares,data)))
