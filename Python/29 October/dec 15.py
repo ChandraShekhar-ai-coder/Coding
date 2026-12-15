@@ -1,5 +1,3 @@
-
-count = 10
-float(count)
-print(count)
-print(type(count))
+v4= 3.14
+v2=(10,6)
+print(type(v2))
