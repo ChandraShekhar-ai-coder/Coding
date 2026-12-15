@@ -1,4 +1,4 @@
 
 count = 10
-int(count)
+floq(count)
 print(count)
