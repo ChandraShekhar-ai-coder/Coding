@@ -1,3 +1,2 @@
-v4= 3.14
-v2= None
-print(type(v2))
+tags = {"nlp", "cv", "nlp", "rl", "cv"}
+print(len(tags))
