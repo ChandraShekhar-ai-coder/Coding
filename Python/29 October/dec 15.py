@@ -1,3 +1,4 @@
 
-count = 10int(count)
+count = 10
+int(count)
 print(count)
