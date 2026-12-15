@@ -2,4 +2,4 @@
 count = 10
 float(count)
 print(count)
-print(())
+print(type())
