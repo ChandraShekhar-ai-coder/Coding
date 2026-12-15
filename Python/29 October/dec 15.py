@@ -1,4 +1,4 @@
 
 count = 10
-floq(count)
+float(count)
 print(count)
